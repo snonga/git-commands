@@ -10,3 +10,6 @@ permet d'ajouter les modifications du repertoire du travail à la zone de prepar
 
 #### git commit
 permet d'enregistre les modifications de la zone de preparation dans le depot git (local)
+
+#### git push 
+permet de pousser les modification vers le repertoire distant
